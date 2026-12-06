@@ -74,3 +74,6 @@ apps/rag/logs/
 graphify-out/cache/
 graphify-out/.graphify_python
 graphify-out/.graphify_root
+
+# ---- OpenCode: 로컬 설정에 provider API 키가 평문으로 들어 있어 커밋하지 않는다 ----
+opencode.json
